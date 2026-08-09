@@ -1,0 +1,55 @@
+{
+  "programming": [
+    "Java",
+    "Python",
+    "C",
+    "C++",
+    "JavaScript",
+    "TypeScript"
+  ],
+  "frontend": [
+    "HTML",
+    "CSS",
+    "React",
+    "Angular",
+    "Vue",
+    "Tailwind CSS"
+  ],
+  "backend": [
+    "Node.js",
+    "Express.js",
+    "Spring Boot",
+    "REST API",
+    "Microservices"
+  ],
+  "database": [
+    "SQL",
+    "MySQL",
+    "PostgreSQL",
+    "MongoDB",
+    "Oracle",
+    "Redis"
+  ],
+  "cloud": [
+    "AWS",
+    "Azure",
+    "Google Cloud",
+    "Docker",
+    "Kubernetes"
+  ],
+  "ai_ml": [
+    "Machine Learning",
+    "Deep Learning",
+    "NLP",
+    "TensorFlow",
+    "PyTorch",
+    "Scikit-learn"
+  ],
+  "tools": [
+    "Git",
+    "GitHub",
+    "Jenkins",
+    "Kafka",
+    "Postman"
+  ]
+}

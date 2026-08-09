@@ -1,0 +1,11 @@
+title,company,location,description,skills
+Java Backend Developer,TechNova,Chennai,"Develop backend applications using Java Spring Boot REST API SQL Docker Git","Java|Spring Boot|REST API|SQL|Docker|Git"
+Full Stack Developer,WebSphere,Bangalore,"Build web applications using React Node.js JavaScript MongoDB Git","React|Node.js|JavaScript|MongoDB|Git"
+Python Developer,DataCore,Hyderabad,"Develop Python applications using Django REST API SQL Docker Git","Python|REST API|SQL|Docker|Git"
+Software Engineer,InnoTech,Bangalore,"Work on software development using Java Python SQL Git and REST API","Java|Python|SQL|Git|REST API"
+Machine Learning Engineer,AIWorks,Bangalore,"Build machine learning models using Python Machine Learning NLP TensorFlow and SQL","Python|Machine Learning|NLP|TensorFlow|SQL"
+Frontend Developer,PixelSoft,Chennai,"Develop responsive interfaces using HTML CSS JavaScript React and Tailwind CSS","HTML|CSS|JavaScript|React|Tailwind CSS"
+Backend Developer,CloudTech,Chennai,"Build scalable backend services using Node.js Express.js MongoDB REST API Docker","Node.js|Express.js|MongoDB|REST API|Docker"
+DevOps Engineer,CloudNova,Bangalore,"Manage cloud infrastructure using AWS Docker Kubernetes Git Jenkins","AWS|Docker|Kubernetes|Git|Jenkins"
+Data Analyst,InsightLabs,Chennai,"Analyze business data using Python SQL Excel and machine learning","Python|SQL|Machine Learning|Git"
+Java Full Stack Developer,CodeWorks,Hyderabad,"Develop full stack applications using Java Spring Boot React SQL and Git","Java|Spring Boot|React|SQL|Git"

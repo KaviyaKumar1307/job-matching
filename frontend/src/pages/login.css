@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+}
+
+.login-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f3f6f9;
+  padding: 30px;
+}
+
+/* MAIN CENTER BOX */
+
+.login-box {
+  width: 780px;
+  min-height: 470px;
+  display: flex;
+  background: white;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* LEFT SIDE */
+
+.login-left {
+  width: 48%;
+  background-image: url("https://images.unsplash.com/photo-1496181133206-80ce9b88a853");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.login-left::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.48);
+}
+
+.overlay {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 45px;
+  color: white;
+}
+
+.overlay h1 {
+  font-size: 30px;
+  margin: 0 0 18px;
+  font-weight: 700;
+}
+
+.overlay p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 250px;
+}
+
+/* RIGHT SIDE */
+
+.login-right {
+  width: 52%;
+  padding: 48px 40px;
+  position: relative;
+  background: #ffffff;
+}
+
+.login-right h2 {
+  text-align: center;
+  font-size: 25px;
+  margin: 0 0 35px;
+  color: #111827;
+  font-weight: 700;
+}
+
+/* CLOSE */
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  border: none;
+  background: transparent;
+  font-size: 27px;
+  color: #999;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  color: #222;
+}
+
+/* FORM */
+
+.login-right form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-right input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  margin-bottom: 16px;
+  border: 1px solid #b8b8b8;
+  font-size: 14px;
+  outline: none;
+  border-radius: 2px;
+}
+
+.login-right input:focus {
+  border-color: #12b8d0;
+  box-shadow: 0 0 0 2px rgba(18, 184, 208, 0.1);
+}
+
+/* FORGOT PASSWORD */
+
+.forgot {
+  color: #12aec5;
+  text-decoration: none;
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+
+/* LOGIN BUTTON */
+
+.login-btn {
+  width: 100%;
+  height: 48px;
+  border: none;
+  background: #12b8d0;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: 0.2s;
+}
+
+.login-btn:hover {
+  background: #0d9fb5;
+}
+
+/* SIGNUP */
+
+.signup-text {
+  text-align: center;
+  margin-top: 28px;
+  font-size: 14px;
+  color: #222;
+}
+
+.signup-link {
+  border: none;
+  background: transparent;
+  color: #12aec5;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .login-box {
+    width: 100%;
+    max-width: 450px;
+  }
+
+  .login-left {
+    display: none;
+  }
+
+  .login-right {
+    width: 100%;
+    padding: 45px 30px;
+  }
+}

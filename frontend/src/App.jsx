@@ -4,7 +4,12 @@ import "./App.css";
 import ResumeAnalysis from "./pages/ResumeAnalysis";
 import JobMatching from "./pages/JobMatching";
 
+
 function App() {
+
+ 
+
+
 
   const [activePage, setActivePage] = useState("Dashboard");
   const [file, setFile] = useState(null);

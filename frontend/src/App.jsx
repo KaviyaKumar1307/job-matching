@@ -6,7 +6,12 @@ import JobMatching from "./pages/JobMatching";
 import SkillGap from "./pages/SkillGap";
 import CareerRoadmap from "./pages/CareerRoadMap";
 
+
 function App() {
+
+ 
+
+
 
   const [activePage, setActivePage] = useState("Dashboard");
   const [file, setFile] = useState(null);

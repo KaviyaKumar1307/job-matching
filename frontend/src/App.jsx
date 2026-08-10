@@ -3,6 +3,8 @@ import axios from "axios";
 import "./App.css";
 import ResumeAnalysis from "./pages/ResumeAnalysis";
 import JobMatching from "./pages/JobMatching";
+import SkillGap from "./pages/SkillGap";
+import CareerRoadmap from "./pages/CareerRoadMap";
 
 function App() {
 
@@ -791,47 +793,13 @@ function App() {
 
 
         {activePage === "Skill Gap" && (
-
-          <section className="dashboard">
-
-            <div className="welcome">
-
-              <h1>
-                Skill Gap 🎯
-              </h1>
-
-              <p>
-                Your missing skills analysis
-                will appear here.
-              </p>
-
-            </div>
-
-          </section>
-
-        )}
+  <SkillGap analysis={analysis} />
+)}
 
 
         {activePage === "Career Roadmap" && (
-
-          <section className="dashboard">
-
-            <div className="welcome">
-
-              <h1>
-                Career Roadmap 🚀
-              </h1>
-
-              <p>
-                Your personalized career roadmap
-                will appear here.
-              </p>
-
-            </div>
-
-                </section>
-
-    )}
+  <CareerRoadmap analysis={analysis} />
+)}
 
   </main>
 

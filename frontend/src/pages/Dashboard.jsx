@@ -13,8 +13,9 @@ import JobCard from "../components/JobCard";
 
 
 const Dashboard = ({
-  analysis,
-  setAnalysis
+    analysis,
+    setAnalysis,
+    user
 }) => {
 
 
@@ -56,11 +57,11 @@ const Dashboard = ({
 
       <div className="mb-8">
 
-        <h1 className="text-2xl font-bold text-slate-800">
+     <h1 className="text-2xl font-bold text-slate-800">
 
-          Welcome back, Kaviya 👋
+    Welcome back, {user?.name || "User"} 👋
 
-        </h1>
+</h1>
 
         <p className="text-slate-400 mt-1">
 

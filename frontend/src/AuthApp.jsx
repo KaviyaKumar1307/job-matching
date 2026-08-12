@@ -5,12 +5,16 @@ import Signup from "./pages/signup";
 
 function AuthApp() {
   const [page, setPage] = useState("login");
+  const [user, setUser] = useState(null);
 
   if (page === "login") {
     return (
       <Login
         onSignup={() => setPage("signup")}
-        onLogin={() => setPage("app")}
+        onLogin={(loggedInUser) => {
+          setUser(loggedInUser);
+          setPage("app");
+        }}
       />
     );
   }
@@ -23,7 +27,7 @@ function AuthApp() {
     );
   }
 
-  return <App />;
+  return <App user={user} />;
 }
 
 export default AuthApp;

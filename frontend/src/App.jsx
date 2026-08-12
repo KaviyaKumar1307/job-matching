@@ -7,12 +7,7 @@ import SkillGap from "./pages/SkillGap";
 import CareerRoadmap from "./pages/CareerRoadMap";
 
 
-function App() {
-
- 
-
-
-
+function App({ user }) {
   const [activePage, setActivePage] = useState("Dashboard");
   const [file, setFile] = useState(null);
 
@@ -140,25 +135,20 @@ function App() {
 
         {/* LOGO */}
 
-        <div className="logo-section">
+        <div
+  className="logo-section"
+  onClick={() => setActivePage("Dashboard")}
+  style={{ cursor: "pointer" }}
+>
+  <div className="logo-icon">
+    ✨
+  </div>
 
-          <div className="logo-icon">
-            ✨
-          </div>
-
-          <div>
-
-            <h1>
-              CareerAI
-            </h1>
-
-            <p>
-              Career Intelligence
-            </p>
-
-          </div>
-
-        </div>
+  <div>
+    <h1>CareerAI</h1>
+    <p>Career Intelligence</p>
+  </div>
+</div>
 
 
         {/* NAVIGATION */}
@@ -264,25 +254,22 @@ function App() {
             </button>
 
 
-            <div className="profile">
+            <div
+  className="profile"
+  onClick={() => alert("Profile clicked")}
+  style={{ cursor: "pointer" }}
+>
 
-              <div className="profile-avatar">
-                K
-              </div>
+  <div className="profile-avatar">
+    K
+  </div>
 
-              <div>
+  <div>
+    <span>{user?.name || "User"}</span>
+    <small>Candidate</small>
+  </div>
 
-                <strong>
-                  Kaviya
-                </strong>
-
-                <small>
-                  Candidate
-                </small>
-
-              </div>
-
-            </div>
+</div>
 
           </div>
 
